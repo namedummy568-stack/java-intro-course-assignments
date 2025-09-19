@@ -1,0 +1,14 @@
+name: Autograder
+
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  autograder:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Run autograder
+      run: |
+        echo "Running autograder for new submission"
+        echo "Autograder results for ${{ github.event.issue.title }}"
